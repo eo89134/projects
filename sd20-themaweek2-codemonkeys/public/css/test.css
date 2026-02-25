@@ -1,0 +1,11 @@
+.body{
+    background-image: url(mondrian-1504681_1920.png);
+}
+
+.container{
+    border: solid 1px black;
+}
+
+.grid{
+    margin-top: 100px;
+}

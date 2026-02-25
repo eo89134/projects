@@ -1,0 +1,92 @@
+body {
+  background-color: gainsboro;
+}
+
+.container {
+  background-color: white;
+}
+
+.pull-right img-thumbnail {
+  margin-top: -10px;
+  margin-bottom: 10px;
+}
+
+.header-row {
+  margin-top: 20px;
+}
+
+.container-about-cantine{
+  grid-template-columns: 12;
+  grid-template-rows: 12;
+  margin: 50px;
+  text-align: end;
+  height: 300px;
+  width: auto;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-size: x-large;
+  background-image: url(/img/mondrian-1504681_1920.png);
+  color:rgb(26, 211, 211);
+  background-repeat: repeat;
+  background-color: rgba(165, 147, 69, 0.075);
+}
+
+.card {
+  width: 450px;
+  height: 450px;
+  border: none;
+}
+
+.form-control {
+  border: none;
+  border-radius: 10px
+}
+
+.fone {
+  padding-left: 10px
+}
+
+.fone input {
+  width: 120%;
+  background: rgba(165, 147, 69, 0.075)
+}
+
+.ftwo input {
+  width: 120%;
+  background: rgba(165, 147, 69, 0.075)
+}
+
+.fthree {
+  padding-left: 10px;
+  padding-right: 45px
+}
+
+.fthree input {
+  background-color: rgba(165, 147, 69, 0.075)
+}
+
+.ffour {
+  padding-left: 10px
+}
+
+.ffour input {
+  width: 120%;
+  background-color: rgba(165, 147, 69, 0.075)
+}
+
+.ffive input {
+  width: 120%;
+  background-color: rgba(165, 147, 69, 0.075)
+}
+
+.rthree {
+  padding-top: 1px
+}
+
+.para1 {
+  height: 10px;
+  font-size: 12px
+}
+
+.para2 {
+  font-size: 12px
+}

@@ -1,0 +1,57 @@
+.body{
+    background-color: gainsboro;
+    max-width: 100;
+}
+
+.div-row-one{
+    display: flex;
+    justify-content: row;
+    margin: 3em 1em 4em 8em ;
+    max-width: 100%;
+}
+
+.transform-img{
+    width: 15em;
+    height: 12em;
+    margin: 1em 1em 1em 1em;
+    max-width: 100%;
+    image-rendering: auto;
+}
+
+.transform-img:hover{
+    transition: all 0.7s ease 0.2s;
+    opacity: 0.6;
+    width: 16em;
+    height: 13em;
+    max-width: 100;
+    image-rendering: crisp-edges;
+}
+
+.border-info-div{
+    border: solid;
+    max-width: 100;
+}
+
+.div-row-two{
+    display: flex;
+    justify-content: row;
+    margin: 1em 1em 0em 8em;
+    max-width: 100;
+}
+
+.detail-div {
+    margin-left: 1.4em;
+    max-width: 100;
+}
+
+@media (min-width:640px) { body {font-size:auto;} }
+@media (min-width:960px) { body {font-size:auto;} }
+@media (min-width:1100px) { body {font-size:auto;} }
+
+@media (min-width:640px) { .div-row-one {font-size:auto;} }
+@media (min-width:960px) { .div-row-one {font-size:auto;} }
+@media (min-width:1100px) { .div-row-one {font-size:auto;} }
+
+@media (min-width:640px) { .div-row-two {font-size:auto;} }
+@media (min-width:960px) { .div-row-two {font-size:auto;} }
+@media (min-width:1100px) { .div-row-two {font-size:auto;} }
